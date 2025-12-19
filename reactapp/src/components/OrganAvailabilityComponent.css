@@ -1,0 +1,101 @@
+/* Container */
+
+.organ-availability {
+
+  max-width: 500px;
+
+  margin: 20px auto;
+
+  padding: 20px 25px;
+
+  background-color: #f8f9fa;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  font-family: Arial, sans-serif;
+
+}
+
+
+
+/* Heading */
+
+.organ-availability h2 {
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  color: #333;
+
+}
+
+
+
+/* Organ type row */
+
+.organ-row {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 8px 12px;
+
+  margin: 6px 0;
+
+  background-color: white;
+
+  border-radius: 6px;
+
+  border: 1px solid #e0e0e0;
+
+  font-size: 15px;
+
+}
+
+
+
+/* Low stock highlight */
+
+.low-stock {
+
+  color: #d9534f;
+
+  font-weight: bold;
+
+}
+
+
+
+/* Last updated text */
+
+.last-updated {
+
+  text-align: center;
+
+  font-size: 13px;
+
+  margin-top: 15px;
+
+  color: #555;
+
+}
+
+
+
+/* Loading & Error states */
+
+.status-message {
+
+  text-align: center;
+
+  font-size: 14px;
+
+  padding: 12px;
+
+  color: #333;
+
+}

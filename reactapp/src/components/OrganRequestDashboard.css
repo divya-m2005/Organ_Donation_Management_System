@@ -1,0 +1,318 @@
+.organ-dashboard {
+
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  padding: 20px;
+
+}
+
+
+
+.organ-dashboard h2 {
+
+  margin-top: 0;
+
+  color: #333;
+
+}
+
+
+
+.filters {
+
+  display: flex;
+
+  gap: 1rem;
+
+  margin-bottom: 1rem;
+
+  flex-wrap: wrap;
+
+}
+
+
+
+.filters select {
+
+  padding: 6px 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+  font-size: 14px;
+
+}
+
+
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background: #fff;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+}
+
+
+
+thead {
+
+  background: #2196f3;
+
+  color: white;
+
+}
+
+
+
+th,
+td {
+
+  padding: 10px 12px;
+
+  text-align: left;
+
+  border-bottom: 1px solid #eee;
+
+}
+
+
+
+tbody tr:hover {
+
+  background-color: #f9f9f9;
+
+}
+
+
+
+.no-requests {
+
+  margin-top: 1rem;
+
+  padding: 10px;
+
+  background: #fff3cd;
+
+  border: 1px solid #ffeeba;
+
+  border-radius: 5px;
+
+  color: #856404;
+
+}
+
+
+
+
+/* Dashboard Container
+
+.organ-dashboard {
+
+  max-width: 1000px;
+
+  margin: 20px auto;
+
+  padding: 20px 25px;
+
+  background-color: #f8f9fa;
+
+  border-radius: 12px;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+  font-family: Arial, sans-serif;
+
+}
+
+
+.organ-dashboard h2 {
+
+  text-align: center;
+
+  margin-bottom: 20px;
+
+  color: #333;
+
+}
+
+
+
+
+
+.filters {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+}
+
+
+
+.filters select {
+
+  padding: 8px 12px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 6px;
+
+  background-color: white;
+
+  font-size: 14px;
+
+  transition: border-color 0.2s ease-in-out;
+
+}
+
+
+
+.filters select:focus {
+
+  border-color: #007bff;
+
+  outline: none;
+
+}
+
+
+
+
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background-color: white;
+
+  border-radius: 6px;
+
+  overflow: hidden;
+
+}
+
+
+
+thead {
+
+  background-color: #007bff;
+
+  color: white;
+
+}
+
+
+
+thead th {
+
+  padding: 12px 10px;
+
+  text-align: left;
+
+  font-size: 14px;
+
+}
+
+
+
+tbody td {
+
+  padding: 10px;
+
+  border-bottom: 1px solid #e0e0e0;
+
+  font-size: 14px;
+
+}
+
+
+
+
+
+tbody tr:hover {
+
+  background-color: #f1f5ff;
+
+}
+
+
+
+
+
+td[data-testid="urgency-cell"] {
+
+  font-weight: bold;
+
+}
+
+
+
+td[data-testid="urgency-cell"]:contains("HIGH") {
+
+  color: #d9534f;
+
+}
+
+
+
+td[data-testid="urgency-cell"]:contains("MEDIUM") {
+
+  color: #f0ad4e;
+
+}
+
+
+
+td[data-testid="urgency-cell"]:contains("LOW") {
+
+  color: #5cb85c;
+
+}
+
+
+
+
+
+.no-requests {
+
+  text-align: center;
+
+  margin-top: 15px;
+
+  font-size: 15px;
+
+  color: #555;
+
+}
+
+
+
+
+
+.status-message {
+
+  text-align: center;
+
+  padding: 12px;
+
+  font-size: 14px;
+
+} */

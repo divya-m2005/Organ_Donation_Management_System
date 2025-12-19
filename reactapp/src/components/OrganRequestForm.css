@@ -1,0 +1,98 @@
+.organ-request-form {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+    /* Two columns for better alignment */
+
+    gap: 1rem 2rem;
+    /* row gap and column gap */
+
+    background: #fff;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+    margin-bottom: 2rem;
+
+}
+
+
+
+.organ-request-form label {
+
+    font-weight: 600;
+
+    align-self: center;
+
+}
+
+
+
+.organ-request-form input,
+
+.organ-request-form select {
+
+    padding: 8px 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+
+    width: 100%;
+
+}
+
+
+
+.organ-request-form button {
+
+    grid-column: 1 / -1;
+    /* span both columns */
+
+    background: #2196f3;
+
+    color: white;
+
+    padding: 10px 15px;
+
+    border: none;
+
+    font-size: 16px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+
+}
+
+
+
+.organ-request-form button:hover {
+
+    background: #1976d2;
+
+}
+
+
+
+.message {
+
+    background-color: #e8f5e9;
+
+    color: #2e7d32;
+
+    padding: 8px 12px;
+
+    border-radius: 6px;
+
+    margin-bottom: 1rem;
+
+}

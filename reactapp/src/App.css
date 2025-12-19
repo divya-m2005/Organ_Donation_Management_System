@@ -1,0 +1,248 @@
+/* Global App Styling */
+
+
+
+body {
+
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+
+  background: linear-gradient(135deg, #ede7f6, #e8eaf6);
+  /* light purple shades */
+
+  min-height: 100vh;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+
+
+/* Home page */
+
+
+
+.home-page {
+
+  text-align: center;
+
+  padding: 3rem;
+
+  background: rgba(255, 255, 255, 0.85);
+
+  border-radius: 12px;
+
+  max-width: 700px;
+
+  margin: auto;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+}
+
+
+
+.home-page h2 {
+
+  color: #512da8;
+  /* deep purple */
+
+  margin-bottom: 1rem;
+
+}
+
+
+
+.home-page p {
+
+  color: #555;
+
+  font-size: 1.1rem;
+
+  margin-bottom: 2rem;
+
+}
+
+
+
+.btn-register {
+
+  display: inline-block;
+
+  background: #673ab7;
+  /* medium purple */
+
+  color: white;
+
+  padding: 0.8rem 1.5rem;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-size: 1rem;
+
+  transition: background 0.3s ease;
+
+  cursor: pointer;
+
+}
+
+
+
+.btn-register:hover {
+
+  background: #311b92;
+  /* darkest purple */
+
+}
+
+
+
+.app-wrapper {
+
+  display: flex;
+
+  flex-direction: column;
+
+  min-height: 100vh;
+
+}
+
+
+
+/* Navbar */
+
+
+
+.navbar {
+
+  background: #673ab7;
+  /* medium purple */
+
+  color: white;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 1rem 2rem;
+
+  align-items: center;
+
+}
+
+
+
+.navbar-logo {
+
+  font-weight: bold;
+
+  font-size: 1.2rem;
+
+}
+
+
+
+.navbar-links {
+
+  list-style: none;
+
+  display: flex;
+
+  gap: 1.5rem;
+
+}
+
+
+
+.navbar-links li a {
+
+  color: white;
+
+  text-decoration: none;
+
+  font-weight: 500;
+
+}
+
+
+
+.navbar-links li a:hover {
+
+  text-decoration: underline;
+
+}
+
+
+
+/* Header */
+
+
+
+.header {
+
+  text-align: center;
+
+  padding: 2rem;
+
+  background: rgba(255, 255, 255, 0.85);
+
+}
+
+
+
+.header h1 {
+
+  margin: 0;
+
+  color: #512da8;
+  /* deep purple */
+
+}
+
+
+
+.header p {
+
+  margin: 0.5rem 0 0;
+
+  color: #555;
+
+}
+
+
+
+/* Main content container */
+
+
+
+.content-container {
+
+  flex: 1;
+
+  padding: 2rem;
+
+}
+
+
+
+/* Footer */
+
+
+
+.footer {
+
+  background: #311b92;
+  /* darkest purple */
+
+  color: white;
+
+  text-align: center;
+
+  padding: 1rem;
+
+}
